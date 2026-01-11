@@ -1,0 +1,4 @@
+Go manages memory automatically using a garbage collector, while still giving you performance close to low-level languages.
+
+
+new allocates memory and returns a pointer to a zero value, while make allocates and initializes slices, maps, and channels so they are ready for use.

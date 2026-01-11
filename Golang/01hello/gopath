@@ -1,0 +1,138 @@
+// Microsoft Windows [Version 10.0.26200.6899]
+// (c) Microsoft Corporation. All rights reserved.
+
+// C:\Golang>cd 01hello
+
+// C:\Golang\01hello>go run main.go
+// # command-line-arguments
+// .\main.go:7:6: undefined: fmt.println (but have Println)
+
+// C:\Golang\01hello>go run main.go
+// heelo this is me 
+// go: unlinkat C:\Users\rohna\AppData\Local\Temp\go-build1285723690\b001\exe\main.exe: The process cannot access the file because it is being used by another process.
+
+// C:\Golang\01hello>go help
+// Go is a tool for managing Go source code.
+
+// Usage:
+
+//         go <command> [arguments]
+
+// The commands are:
+
+//         bug         start a bug report
+//         build       compile packages and dependencies
+//         clean       remove object files and cached files
+//         doc         show documentation for package or symbol
+//         env         print Go environment information
+//         fix         update packages to use new APIs
+//         fmt         gofmt (reformat) package sources
+//         generate    generate Go files by processing source
+//         get         add dependencies to current module and install them
+//         install     compile and install packages and dependencies
+//         list        list packages or modules
+//         mod         module maintenance
+//         work        workspace maintenance
+//         run         compile and run Go program
+//         telemetry   manage telemetry data and settings
+//         test        test packages
+//         tool        run specified go tool
+//         version     print Go version
+//         vet         report likely mistakes in packages
+
+// Use "go help <command>" for more information about a command.
+
+// Additional help topics:
+
+//         buildconstraint build constraints
+//         buildjson       build -json encoding
+//         buildmode       build modes
+//         c               calling between Go and C
+//         cache           build and test caching
+//         environment     environment variables
+//         filetype        file types
+//         goauth          GOAUTH environment variable
+//         go.mod          the go.mod file
+//         gopath          GOPATH environment variable
+//         goproxy         module proxy protocol
+//         importpath      import path syntax
+//         modules         modules, module versions, and more
+//         module-auth     module authentication using go.sum
+//         packages        package lists and patterns
+//         private         configuration for downloading non-public code
+//         testflag        testing flags
+//         testfunc        testing functions
+//         vcs             controlling version control with GOVCS
+
+// Use "go help <topic>" for more information about that topic.
+
+
+// C:\Golang\01hello>go env GOPATH
+// C:\Users\rohna\go
+
+// C:\Golang\01hello>cd Users/rohna/go
+// The system cannot find the path specified.
+
+// C:\Golang\01hello>cd C:/Users/rohna/go
+
+// C:\Users\rohna\go>ls
+// 'ls' is not recognized as an internal or external command,
+// operable program or batch file.
+
+// C:\Users\rohna\go>ls
+// 'ls' is not recognized as an internal or external command,
+// operable program or batch file.
+
+// C:\Users\rohna\go>dir
+//  Volume in drive C is OS
+//  Volume Serial Number is A2E0-EC47
+
+//  Directory of C:\Users\rohna\go
+
+// 23-12-2025  13:32    <DIR>          .
+// 23-12-2025  13:11    <DIR>          ..
+// 23-12-2025  13:32    <DIR>          bin
+// 23-12-2025  13:15    <DIR>          pkg
+//                0 File(s)              0 bytes
+//                4 Dir(s)  195,555,414,016 bytes free
+
+// C:\Users\rohna\go>cd pkg
+
+// C:\Users\rohna\go\pkg>dir
+//  Volume in drive C is OS
+//  Volume Serial Number is A2E0-EC47
+
+//  Directory of C:\Users\rohna\go\pkg
+
+// 23-12-2025  13:15    <DIR>          .
+// 23-12-2025  13:32    <DIR>          ..
+// 23-12-2025  13:16    <DIR>          mod
+// 23-12-2025  13:15    <DIR>          sumdb
+//                0 File(s)              0 bytes
+//                4 Dir(s)  195,555,426,304 bytes free
+
+// C:\Users\rohna\go\pkg>cd mod
+
+// C:\Users\rohna\go\pkg\mod>dir
+//  Volume in drive C is OS
+//  Volume Serial Number is A2E0-EC47
+
+//  Directory of C:\Users\rohna\go\pkg\mod
+
+// 23-12-2025  13:16    <DIR>          .
+// 23-12-2025  13:15    <DIR>          ..
+// 23-12-2025  13:15    <DIR>          cache
+// 23-12-2025  13:16    <DIR>          github.com
+// 23-12-2025  13:15    <DIR>          golang.org
+// 23-12-2025  13:16    <DIR>          honnef.co
+// 23-12-2025  13:16    <DIR>          mvdan.cc
+//                0 File(s)              0 bytes
+//                7 Dir(s)  195,563,552,768 bytes free
+
+
+
+// go env -- GOOS
+
+// GOOS = "windows" go build
+
+
